@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+include/secrets.h
+recordings/
+inbox/
+.DS_Store
